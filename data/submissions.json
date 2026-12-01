@@ -322,5 +322,32 @@
       "repositoryUrl": "https://github.com/example/super-dev-tool",
       "category": "cli-tools"
     }
+  },
+  {
+    "id": "sub_1796151638102_vtoqb",
+    "target": "mcpshelf",
+    "submittedAt": "2026-12-01T19:00:38.102Z",
+    "status": "queued",
+    "trustScore": 8.8,
+    "item": {
+      "name": "test-mcp-server",
+      "description": "A test MCP server for verification",
+      "category": "developer-tools",
+      "repositoryUrl": "https://github.com/example/test-mcp",
+      "packageIdentifier": "@example/test-mcp"
+    }
+  },
+  {
+    "id": "sub_1796151638109_cde7d",
+    "target": "devshelf",
+    "submittedAt": "2026-12-01T19:00:38.109Z",
+    "status": "queued",
+    "trustScore": 9,
+    "item": {
+      "name": "SuperDevTool",
+      "description": "Free open source development tool",
+      "repositoryUrl": "https://github.com/example/super-dev-tool",
+      "category": "cli-tools"
+    }
   }
 ]
