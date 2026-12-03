@@ -42,6 +42,13 @@
 
 ## 🚀 1-Click Quickstart Example
 
+Try the 45-second disaster-prevention demos locally in one command:
+
+```bash
+npx @ritualdev-lab/agentshield demo   # Blocks .env exfil & redacts Stripe keys live
+npx @ritualdev-lab/dbshield demo      # Blocks DROP TABLE / PII leaks & dispatches Slack [Approve / Reject]
+```
+
 Install the **AgentShield** security firewall into Claude Desktop:
 
 ```json
@@ -70,6 +77,13 @@ Or install **DBShield** database guardrail into Cursor:
   }
 }
 ```
+
+### 🏢 Team Rollout / AI Agent Security & SOC 2 Audit Setup ($299–$999/team)
+
+Auditing your company's **Cursor, Claude Code, Copilot, and MCP servers** for **SOC 2, HIPAA, PCI-DSS v4.0, GDPR, or EU AI Act** compliance?
+
+- **Turnkey Team Rollout ($299–$999/team):** Org-wide AgentShield + DBShield + MCPShelf Allowlist configuration, Slack/Teams Two-Man SQL Approvals, SIEM streaming, and custom signed **SOC 2 / HIPAA / PCI-DSS / GDPR / EU AI Act PDF evidence packs**.
+- 👉 [**Book Team Rollout / SOC 2 Audit Setup (`security@ritualdev.in`)**](mailto:security@ritualdev.in?subject=MCPShelf%20%2B%20AgentShield%20%2B%20DBShield%20Team%20Rollout%20%26%20SOC%202%20Setup) &nbsp;·&nbsp; [**AgentShield Team Plans**](https://agentshield.ritualdev.in/#pricing) &nbsp;·&nbsp; [**DBShield Enterprise**](https://github.com/RitualDev-Lab/DBShield#-team-rollout--ai-agent-security--soc-2-audit-setup-299999team)
 
 ---
 
