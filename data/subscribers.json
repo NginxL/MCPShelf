@@ -70,5 +70,11 @@
     "subscribedAt": "2026-12-01T19:00:36.778Z",
     "source": "unit-test",
     "status": "active"
+  },
+  {
+    "email": "agent_1796256805068@testbench.ai",
+    "subscribedAt": "2026-12-03T00:13:25.070Z",
+    "source": "unit-test",
+    "status": "active"
   }
 ]
