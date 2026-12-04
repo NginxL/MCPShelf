@@ -68,7 +68,7 @@
       if (!href || href.startsWith('#')) return;
       var card = target.closest('[data-server-id], [data-id]');
       var serverId = target.getAttribute('data-server-id') || (card && (card.getAttribute('data-server-id') || card.getAttribute('data-id'))) || deriveServerSlug();
-      if (href.startsWith('cursor://') || href.startsWith('vscode://')) {
+      if (/^(cursor|vscode):/i.test(href)) {
         emit('install_copy', serverId, document.title || '', href);
         return;
       }
@@ -77,11 +77,8 @@
           var parsed = new URL(href);
           if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return;
           if (parsed.hostname === window.location.hostname) return;
-          if (
-            parsed.hostname === 'twitter.com' ||
-            parsed.hostname.endsWith('.twitter.com') ||
-            (parsed.hostname === 'x.com' && parsed.pathname.startsWith('/intent'))
-          ) return;
+          var host = parsed.hostname.toLowerCase();
+          if (host === 'twitter.com' || host.endsWith('.twitter.com') || ((host === 'x.com' || host.endsWith('.x.com')) && parsed.pathname.indexOf('/intent') === 0)) return;
           emit('outbound_click', serverId, target.textContent.trim(), href);
         } catch (e) {}
       }
