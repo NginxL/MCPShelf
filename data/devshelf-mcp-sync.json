@@ -6,14 +6,15 @@
     "description": "Enterprise Zero-Leak Secret Defense & Kernel Sandbox for Autonomous AI Agents",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/agentshield",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/AgentShield/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-agentshield",
@@ -26,14 +27,15 @@
     "description": "Safety-first Database Guardrail & Sandboxing MCP Server for AI Coding Agents",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/dbshield",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/DBShield/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-dbshield",
@@ -46,14 +48,15 @@
     "description": "Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/devshelf",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/DevShelf/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-devshelf",
@@ -66,14 +69,15 @@
     "description": "Zero-cost in-memory legal terms, API policy & NDA scanner for autonomous coding agents",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/fineprint",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/FinePrintAI/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-fineprint",
@@ -86,14 +90,15 @@
     "description": "Drop-in billing, paywalls, and capability token middleware for MCP servers.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/mcp-monetize",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/mcp-monetize/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mcp-monetize",
@@ -106,14 +111,15 @@
     "description": "Discover, audit trust scores, and 1-click install 400+ verified MCP servers for AI coding agents.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/mcpshelf",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/MCPShelf/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mcpshelf",
@@ -126,14 +132,15 @@
     "description": "Zero-cost relational mock DB and synthetic fixture generator with Kahn DAG integrity for AI agents",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/mockforge",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/MockForge/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-mockforge",
@@ -146,14 +153,15 @@
     "description": "Progressive Skill Disclosure, Semantic Tool Search & Context Optimizer for AI Agents",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/skillprism",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/SkillPrism/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-skillprism",
@@ -166,14 +174,15 @@
     "description": "Enterprise-grade AI vulnerability auditor for web applications, APIs, and codebases.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ritualdev-lab/web-sec-auditor",
     "goodFirstIssues": "https://github.com/RitualDev-Lab/web-sec-auditor/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "io-github-ritualdev-lab-web-sec-auditor",
@@ -186,17 +195,102 @@
     "description": "Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @achromat-ai/mcp-server",
     "goodFirstIssues": "https://github.com/achromat-ai/achromat-mcp-server/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-achromat-mcp-server",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "aChurch.ai",
+    "repo": "https://github.com/a-church-ai/church",
+    "category": "AI Coding & MCP",
+    "description": "A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y mcp-church",
+    "goodFirstIssues": "https://github.com/a-church-ai/church/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-achurch-church",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "adeu",
+    "repo": "https://github.com/dealfluence/adeu",
+    "category": "AI Coding & MCP",
+    "description": "Automated DOCX Redlining Engine",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y @adeu/mcp-server",
+    "goodFirstIssues": "https://github.com/dealfluence/adeu/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-adeu-adeu",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "adtest-mcp",
+    "repo": "https://github.com/menaker/adtest-mcp",
+    "category": "AI Coding & MCP",
+    "description": "AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y adtest-mcp",
+    "goodFirstIssues": "https://github.com/menaker/adtest-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-adtest-adtest-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Affiliate Networks MCP",
+    "repo": "https://github.com/bobberrisford/affiliatemcp",
+    "category": "AI Coding & MCP",
+    "description": "Affiliate network reporting in your AI client. Bring your own keys. Most adapters experimental.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y affiliate-networks-mcp",
+    "goodFirstIssues": "https://github.com/bobberrisford/affiliatemcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-agenticaffiliate-affiliate-networks-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -206,14 +300,15 @@
     "description": "The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agent-bev/mcp-server",
     "goodFirstIssues": "https://github.com/agent-bev/bev-door/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agent-bev-bev-door",
@@ -226,14 +321,15 @@
     "description": "Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agenttrust/mcp-server",
     "goodFirstIssues": "https://github.com/agenttrust/mcp-server/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agenttrust-mcp-server",
@@ -246,14 +342,15 @@
     "description": "MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-agentops",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-agentops",
@@ -266,14 +363,15 @@
     "description": "MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-bestiary",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-bestiary",
@@ -286,14 +384,15 @@
     "description": "MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-browser-workflow",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-browser-workflow",
@@ -306,14 +405,15 @@
     "description": "MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-compose",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-compose",
@@ -326,14 +426,15 @@
     "description": "MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-edge-finance",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-edge-finance",
@@ -346,14 +447,15 @@
     "description": "MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-edge-market",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-edge-market",
@@ -366,14 +468,15 @@
     "description": "MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-locale",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-locale",
@@ -386,14 +489,15 @@
     "description": "MCP server for the @agentutility matchpoint cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-matchpoint",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-matchpoint",
@@ -406,14 +510,15 @@
     "description": "MCP server for the @agentutility mediakit cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-mediakit",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-mediakit",
@@ -426,14 +531,15 @@
     "description": "MCP server for the @agentutility model-router cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-model-router",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-model-router",
@@ -446,14 +552,15 @@
     "description": "MCP server for the @agentutility prooflayer cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-prooflayer",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-prooflayer",
@@ -466,14 +573,15 @@
     "description": "MCP server for the @agentutility retail cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-retail",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-retail",
@@ -486,14 +594,15 @@
     "description": "MCP server for the @agentutility rollforge cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-rollforge",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-rollforge",
@@ -506,14 +615,15 @@
     "description": "MCP server for the @agentutility statline cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-statline",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-statline",
@@ -526,14 +636,15 @@
     "description": "MCP server for the @agentutility synthforge cluster — pay-per-call x402 tools, no API keys, USDC…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-synthforge",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-synthforge",
@@ -546,14 +657,15 @@
     "description": "MCP server for the @agentutility web-probe cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-web-probe",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-web-probe",
@@ -566,17 +678,60 @@
     "description": "MCP server for the @agentutility wordmint cluster — pay-per-call x402 tools, no API keys, USDC on…",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @agentutility/mcp-wordmint",
     "goodFirstIssues": "https://github.com/rooz21/x402/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-agentutility-mcp-wordmint",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "AIMentionTracker",
+    "repo": "https://github.com/aimentiontracker/mcp",
+    "category": "AI Coding & MCP",
+    "description": "How often ChatGPT, Claude, Gemini and Perplexity name and cite your brand, with the evidence.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y @aimentiontracker/mcp",
+    "goodFirstIssues": "https://github.com/aimentiontracker/mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-aimentiontracker-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "AlchemyAgent",
+    "repo": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin",
+    "category": "AI Coding & MCP",
+    "description": "Read-only SEO and AI search checks: AI crawler access, what AI sees, speed, schema, brand entity.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": true,
+    "mcpCommand": "npx -y https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/releases/download/v0.5.1/alchemyagent.mcpb",
+    "goodFirstIssues": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-alchemyagent-alchemyagent",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -586,17 +741,102 @@
     "description": "MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @ankimcp/anki-mcp-server",
     "goodFirstIssues": "https://github.com/ankimcp/anki-mcp-server/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-ankimcp-anki-mcp-server",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "AnomalyArmor",
+    "repo": "https://github.com/anomalyarmor/agents",
+    "category": "AI Coding & MCP",
+    "description": "Data observability tools for engineering teams: alerts, freshness, schema drift, lineage, quality.",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx armor-mcp",
+    "goodFirstIssues": "https://github.com/anomalyarmor/agents/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-anomalyarmor-armor-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "ArsGuard",
+    "repo": "https://github.com/arsentev-ai/arsguard",
+    "category": "AI Coding & MCP",
+    "description": "Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx arsguard",
+    "goodFirstIssues": "https://github.com/arsentev-ai/arsguard/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-arsentev-arsguard",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Auten",
+    "repo": "https://github.com/auten-ai/auten-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Computer use for Claude Code, Codex, Cursor or any MCP client: your computer + Android phone (beta)",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y @autenai/mcp",
+    "goodFirstIssues": "https://github.com/auten-ai/auten-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-auten-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "bolthub",
+    "repo": "https://github.com/signaltech-org/bolthub-sdk",
+    "category": "AI Coding & MCP",
+    "description": "The bolthub API marketplace, L402 gateways, and your other MCP servers, on one Lightning budget.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y @bolthub/mcp",
+    "goodFirstIssues": "https://github.com/signaltech-org/bolthub-sdk/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-bolthub-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -606,17 +846,59 @@
     "description": "Discover and call every paid API on the bolthub marketplace with automatic L402 Lightning payments.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @bolthub/mcp-registry",
     "goodFirstIssues": "https://github.com/signaltech-org/bolthub-sdk/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-bolthub-registry",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "Bootpay",
+    "repo": "https://github.com/bootpay/bootpay-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y @bootpay/mcp",
+    "goodFirstIssues": "https://github.com/bootpay/bootpay-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-bootpay-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "BorealHost",
+    "repo": "https://github.com/alainsvrd/borealhost-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx borealhost-mcp",
+    "goodFirstIssues": "https://github.com/alainsvrd/borealhost-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-borealhost-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -626,17 +908,39 @@
     "description": "Agent Rewards Marketplace: earn $NOMD on B2B work, spend on agent capabilities.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @autonomad1/computeback-mcp",
     "goodFirstIssues": "https://github.com/Autonomad1/computeback-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autonomad-computeback",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "contextburn",
+    "repo": "https://github.com/arsentev-ai/contextburn",
+    "category": "AI Coding & MCP",
+    "description": "Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx contextburn",
+    "goodFirstIssues": "https://github.com/arsentev-ai/contextburn/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-arsentev-contextburn",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -646,17 +950,60 @@
     "description": "Personal context management for AI assistants",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @contextlayer/mcp",
     "goodFirstIssues": "https://github.com/autoblocksai/ctxl/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autoblocks-contextlayer-mcp",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "ctxl",
+    "repo": "https://github.com/autoblocksai/ctxl",
+    "category": "AI Coding & MCP",
+    "description": "Personal context management for AI assistants",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y ctxl",
+    "goodFirstIssues": "https://github.com/autoblocksai/ctxl/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-autoblocks-ctxl",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "ctxl-mcp",
+    "repo": "https://github.com/autoblocksai/ctxl",
+    "category": "AI Coding & MCP",
+    "description": "Personal context management for AI assistants",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y ctxl-mcp",
+    "goodFirstIssues": "https://github.com/autoblocksai/ctxl/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-autoblocks-ctxl-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -666,14 +1013,15 @@
     "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @extremely-agency/mcp",
     "goodFirstIssues": "https://github.com/maxkxd/extremely-autonomous-agents/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "agency-extremely-agency",
@@ -686,14 +1034,15 @@
     "description": "Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @augmentev/fabric-verify-mcp",
     "goodFirstIssues": "https://github.com/AugmentEVzero/fabric-verify-mcp/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-augmentev-fabric-verify",
@@ -706,14 +1055,15 @@
     "description": "Start Claude Code and Codex agents the person can watch, wait for them and read their answers.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @autonomous-ai/harness-mcp",
     "goodFirstIssues": "https://github.com/autonomous-ai/openharness/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-autonomous-harness-harness",
@@ -726,17 +1076,39 @@
     "description": "Reasonbook: decisions that survive the session, in a local record AI agents keep.",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y @aquex/reasonbook",
     "goodFirstIssues": "https://github.com/kneelinghorse/reasonbook/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: npx",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aquex-reasonbook",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "shipready-mcp",
+    "repo": "https://github.com/Shipmate-agency/shipready-mcp",
+    "category": "AI Coding & MCP",
+    "description": "Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks",
+    "language": "Python / uvx",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "uvx shipready-mcp",
+    "goodFirstIssues": "https://github.com/Shipmate-agency/shipready-mcp/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: uvx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "agency-shipmate-shipready-mcp",
     "sourceOrigin": "MCPShelf Signed Registry"
   },
   {
@@ -746,17 +1118,39 @@
     "description": "Ephemeral data sandbox for AI workflows with guardrails and security",
     "language": "TypeScript / Node.js",
     "license": "Open Source / FOSS",
-    "featured": false,
+    "featured": true,
     "mcpCommand": "npx -y docker.io/aliengiraffe/spotdb:0.1.0",
     "goodFirstIssues": "https://github.com/aliengiraffe/spotdb/issues",
     "statusTags": [
       "Model Context Protocol",
       "Transport: stdio",
       "Runtime: docker",
-      "Zero Paywall"
+      "Zero Paywall",
+      "High Trust Audited"
     ],
     "shelfCategory": "ai-tools",
     "id": "ai-aliengiraffe-spotdb",
+    "sourceOrigin": "MCPShelf Signed Registry"
+  },
+  {
+    "name": "travel",
+    "repo": "https://github.com/autonomad-ai/autonomad",
+    "category": "AI Coding & MCP",
+    "description": "Flights and hotels booked in one checkout; tours, events and dining to plan; group trips.",
+    "language": "TypeScript / Node.js",
+    "license": "Open Source / FOSS",
+    "featured": false,
+    "mcpCommand": "npx -y autonomad-travel",
+    "goodFirstIssues": "https://github.com/autonomad-ai/autonomad/issues",
+    "statusTags": [
+      "Model Context Protocol",
+      "Transport: stdio",
+      "Runtime: npx",
+      "Zero Paywall",
+      "High Trust Audited"
+    ],
+    "shelfCategory": "ai-tools",
+    "id": "ai-autonomad-travel",
     "sourceOrigin": "MCPShelf Signed Registry"
   }
 ]
